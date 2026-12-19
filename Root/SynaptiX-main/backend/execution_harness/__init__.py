@@ -1,0 +1,1 @@
+"""Interruption-resilient execution harness."""

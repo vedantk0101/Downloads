@@ -1,0 +1,15 @@
+# SENTINEL Windows Companion Requirements
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+python-dotenv>=1.0.0
+requests>=2.32.0
+# Optional enhanced Windows monitoring & automation (native ctypes/Win32 fallbacks included)
+psutil>=6.0.0
+playwright>=1.46.0
+pywin32>=306; sys_platform == "win32"
+Pillow>=10.0.0
+
+# Clipboard and desktop keyboard automation
+pyautogui>=0.9.54; sys_platform == "win32"
+pyperclip>=1.9.0

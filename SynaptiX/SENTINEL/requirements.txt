@@ -1,0 +1,4 @@
+# SENTINEL — Combined Python Requirements (Backend + Windows Companion)
+-r backend/requirements.txt
+-r companion/requirements.txt
+pytest>=8.0.0
